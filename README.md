@@ -309,13 +309,4 @@ Before any output is written, three checks run and must all pass:
 
 ---
 
-## What is and is not Published to GitHub
 
-| File | Published | Reason |
-|------|-----------|--------|
-| `masking.ipynb` | ✅ Yes | Outputs cleared, no paths or credentials in code |
-| `.env.example` | ✅ Yes | Template only — no real values |
-| `README.md` | ✅ Yes | No personal details |
-| `etl.ipynb` | ❌ No | Gitignored — saved outputs contained hostname, IP, and PII |
-| `.env` | ❌ No | Gitignored — contains real file paths |
-| `DATA_SET/*.csv` | ❌ No | Gitignored — raw and output data files |
